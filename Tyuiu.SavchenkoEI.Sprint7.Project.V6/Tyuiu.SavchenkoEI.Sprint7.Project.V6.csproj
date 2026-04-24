@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>Tyuiu.SavchenkoEI.Sprint7.Project.V6</AssemblyName>
+    <RootNamespace>Tyuiu.SavchenkoEI.Sprint7.Project.V6</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="HIC.System.Windows.Forms.DataVisualization" Version="1.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Tyuiu.SavchenkoEI.Sprint7.Project.V6.Lib\Tyuiu.SavchenkoEI.Sprint7.Project.V6.Lib.csproj" />
+  </ItemGroup>
+
+</Project>

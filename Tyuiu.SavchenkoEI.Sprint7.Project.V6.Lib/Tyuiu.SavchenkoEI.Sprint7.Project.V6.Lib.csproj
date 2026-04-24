@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>Tyuiu.SavchenkoEI.Sprint7.Project.V6.Lib</AssemblyName>
+    <RootNamespace>Tyuiu.SavchenkoEI.Sprint7.Project.V6.Lib</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup Condition="Exists('..\tyuiu.cources.programming.interfaces.dll')">
+    <Reference Include="tyuiu.cources.programming.interfaces">
+      <HintPath>..\tyuiu.cources.programming.interfaces.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
